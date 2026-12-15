@@ -32,7 +32,7 @@ Focused on Reliability, Observability, Infrastructure as Code and Cloud Architec
 🏅 Site Reliability Engineering Foundation... ⚡<br>
 🏅 AWS Certified Cloud Practitioner... ⚡<br>
 🏅 AWS Certified Solutions Architect – Associate... ⚡<br>
-🏅 AWS Certified Cloud IA Practitioner... ⚡<br>
+🏅 AWS Certified IA Practitioner... ⚡<br>
 🏅 FinOps Certified Practitioner... ⚡<br>
 🏅 FinOps Certified Engineer... ⚡<br>
 🏅 Google Cloud – Generative AI Leader... ⚡<br>
